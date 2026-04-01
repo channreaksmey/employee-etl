@@ -1,0 +1,16 @@
+# Core
+pandas>=1.5.0
+numpy>=1.21.0
+
+# Database
+SQLAlchemy>=1.4.0
+pymysql>=1.0.0
+cryptography>=3.0.0
+
+# Airflow
+apache-airflow==2.7.3
+apache-airflow-providers-mysql>=5.0.0
+
+# Dashboard
+streamlit>=1.28.0
+plotly>=5.18.0
